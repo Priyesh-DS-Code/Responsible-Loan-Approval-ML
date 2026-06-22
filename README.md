@@ -35,11 +35,15 @@ User Input → Streamlit Web App → Voting Classifier Pipeline → Approved / R
 ```
 Loan-Approval-Predictor/
 │
-├── app.py
-├── requirements.txt
+├── .vscode/
+├── artifacts/
+│   ├── voting_classsifier.pkl
+├── .gitignore
 ├── README.md
+├── app.py
 ├── app_screenshot.png
-└── loan-approval-predictor.ipynb
+├── loan-approval-predictor.ipynb
+└── requirements.txt
 ```
 
 ---
