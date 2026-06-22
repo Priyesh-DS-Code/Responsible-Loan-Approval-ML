@@ -1,1 +1,4 @@
-"artifacts/" 
+artifacts/
+artifacts/voting_classifier.pkl
+data/loan_data.csv
+*.pkl
