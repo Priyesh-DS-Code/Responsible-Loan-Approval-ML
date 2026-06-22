@@ -75,18 +75,18 @@ if st.button("Predict"):
 
     data = pd.DataFrame({
         "person_age": [age],
+        "person_gender": [gender],
+        "person_education": [education],
         "person_income": [income],
         "person_emp_exp": [experience],
+        "person_home_ownership": [home_ownership],
         "loan_amnt": [loan_amount],
+        "loan_intent": [loan_intent],
         "loan_int_rate": [interest_rate],
         "loan_percent_income": [loan_percent_income],
         "cb_person_cred_hist_length": [credit_history],
         "credit_score": [credit_score],
-        "person_education": [education],
-        "person_gender": [gender],
-        "previous_loan_defaults_on_file": [previous_default],
-        "person_home_ownership": [home_ownership],
-        "loan_intent": [loan_intent]
+        "previous_loan_defaults_on_file": [previous_default], 
     })
 
     prediction = model.predict(data)[0]
