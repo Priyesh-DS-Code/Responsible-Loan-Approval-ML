@@ -16,7 +16,11 @@ class EducationGrouper(BaseEstimator, TransformerMixin):
     def get_feature_names_out(self, input_features=None):
         return input_features
 
-model = joblib.load("artifacts/voting_classifier.pkl")
+@st.cache_resource
+def load_model():
+    return joblib.load("artifacts/voting_classifier.pkl")
+
+model = load_model()
 
 st.set_page_config(page_title="LoanSense", page_icon="💰", layout="centered")
 
